@@ -130,7 +130,7 @@ geoService.dispose();
 
 Les paramètres sont optimisés pour une précision maximale :
 - `accuracy`: `LocationAccuracy.best`
-- `distanceFilter`: 1 mètre (mise à jour tous les 1 mètre)
+- `distanceFilter`: 0 mètre (mise à jour le plus souvent possible)
 - `intervalDuration`: 5 secondes
 - Service au premier plan activé avec notification
 
